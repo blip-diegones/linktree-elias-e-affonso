@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Links oficiais do Espaço Elias Affonso · Clínica Odontológica.">
+  <title>Espaço Elias Affonso | Links</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+    :root{
+      --ink:#132631;      /* navy exato da logo do cliente */
+      --ink-2:#0c1a22;
+      --paper:#f7f5ef;    /* cream quente, combina com a linha fina da logo */
+      --mist:#dfe8e3;
+      --sage:#6f8f82;     /* verde-sálvia, tom secundário da folha */
+      --brass:#b8874f;    /* acento quente para destaque/CTA */
+      --ease:cubic-bezier(.22,.61,.36,1);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100vh;display:grid;place-items:center;
+      background:
+        radial-gradient(120% 90% at 20% -10%, #1a3644 0%, transparent 55%),
+        radial-gradient(110% 80% at 100% 110%, var(--ink-2) 0%, transparent 60%),
+        var(--ink);
+      color:var(--ink);font-family:"DM Sans",Arial,sans-serif;overflow-x:hidden;
+    }
+    @media (prefers-reduced-motion: no-preference){
+      .rise{opacity:0;transform:translateY(14px);animation:rise .7s var(--ease) forwards}
+    }
+    @keyframes rise{to{opacity:1;transform:translateY(0)}}
+
+    main{width:min(100%,480px);padding:54px 24px 36px;text-align:center;position:relative;z-index:1}
+
+    /* Signature: a logo real do cliente, em duotone claro para o fundo escuro */
+    .mark{width:66px;height:66px;margin:0 auto 18px;color:var(--mist)}
+    .mark svg{width:100%;height:100%;display:block}
+
+    .name{font-family:"Playfair Display",serif;color:#fff;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+    .sub{color:var(--brass);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;margin:10px 0 26px;font-weight:600}
+    .intro{font-family:"Playfair Display",serif;font-style:italic;color:#e4efeb;font-size:17.5px;margin:0 0 30px;line-height:1.45}
+
+    .links{display:grid;gap:12px}
+    .link{
+      min-height:70px;padding:14px 18px 14px 22px;background:var(--paper);
+      border:1px solid rgba(255,255,255,.3);border-radius:2px;
+      display:flex;align-items:center;gap:14px;text-align:left;color:var(--ink);
+      text-decoration:none;box-shadow:0 8px 22px rgba(4,15,20,.24);
+      transition:transform .22s var(--ease), box-shadow .22s var(--ease), background .22s var(--ease);
+    }
+    .link:hover, .link:focus-visible{transform:translateY(-3px);background:#fff;box-shadow:0 14px 30px rgba(4,15,20,.32)}
+    .link:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+    .icon{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:var(--sage)}
+    .icon svg{width:17px;height:17px}
+    .text{flex:1 1 auto;min-width:0}
+    .label{font-size:15px;font-weight:700;display:block}
+    .detail{display:block;font-size:11.5px;font-weight:400;color:#5c7772;margin-top:3px}
+    .arrow{flex:0 0 auto;height:30px;width:30px;border:1px solid #b7c9c3;border-radius:50%;display:grid;place-items:center;font-size:17px;color:var(--sage)}
+
+    .google .icon{background:#f6ecdd;color:var(--brass)}
+    .google .stars{color:var(--brass);font-size:11px;letter-spacing:1.5px;display:block;margin-bottom:2px}
+
+    .location{color:#bcd0cb;margin:30px 0 0;font-size:12px;letter-spacing:.02em}
+    .location:before{content:"⌖";font-size:16px;vertical-align:-1px;margin-right:6px;color:var(--brass)}
+    .insta{display:inline-flex;align-items:center;gap:6px;margin-top:18px;color:#cfe0da;font-size:12.5px;text-decoration:none;border-bottom:1px solid rgba(207,224,218,.5);padding-bottom:3px;transition:color .2s var(--ease), border-color .2s var(--ease)}
+    .insta:hover{color:#fff;border-color:#fff}
+    .insta svg{width:13px;height:13px}
+    .foot{margin-top:40px;color:rgba(220,239,236,.5);font-size:10px;letter-spacing:.06em}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark rise" style="animation-delay:.02s">
+      <svg viewBox="0 0 204 204" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path fill="currentColor" d="M 101.28 149.41 C101.99,153.57 102.06,156.32 101.45,156.88 C100.11,158.13 89.52,154.46 84.48,150.98 C74.38,144.04 70.30,135.97 71.46,125.25 C72.52,115.38 72.44,113.96 70.53,109.00 C69.23,105.62 68.91,102.51 69.24,96.50 C69.76,87.07 73.06,78.98 80.26,69.50 C85.36,62.80 99.28,48.46 102.22,46.88 C103.84,46.02 105.45,47.16 113.14,54.68 C130.12,71.27 137.04,82.93 137.81,96.25 C138.16,102.40 137.82,105.34 136.14,110.31 C134.45,115.32 134.22,117.28 135.01,120.03 C137.92,130.18 134.69,140.49 126.23,148.10 C121.11,152.70 111.96,157.00 107.28,157.00 C104.76,157.00 104.75,156.95 105.41,150.75 C106.49,140.61 110.84,132.90 121.05,123.00 L 129.82 114.50 L 125.66 107.40 C123.37,103.49 120.19,98.54 118.58,96.40 C111.26,86.61 104.67,79.00 103.52,79.00 C101.11,79.00 85.97,98.77 79.77,110.00 L 77.29 114.50 L 85.94 123.00 C95.74,132.63 99.52,139.13 101.28,149.41 ZM 131.00 109.66 C131.00,111.81 131.97,111.21 133.03,108.41 C133.58,106.99 134.05,102.37 134.09,98.16 C134.17,89.53 132.52,84.66 126.27,75.17 C121.96,68.64 105.32,51.00 103.45,51.00 C101.27,51.00 83.09,71.00 79.01,77.89 C73.60,87.02 71.79,94.45 72.96,102.73 C73.85,109.02 74.88,111.59 75.65,109.46 C77.91,103.21 100.89,74.00 103.55,74.00 C106.53,74.00 131.00,105.78 131.00,109.66 ZM 114.77 165.49 C108.80,166.90 99.81,167.29 95.50,166.32 C78.01,162.41 65.75,153.41 58.95,139.50 C53.63,128.63 52.75,118.20 56.07,105.44 C57.99,98.04 64.45,85.00 66.18,85.00 C67.42,85.00 65.90,91.12 63.44,96.04 C52.34,118.29 58.48,142.75 78.37,155.52 C87.89,161.63 94.23,163.30 106.00,162.81 C116.87,162.36 123.63,159.84 132.63,152.90 C149.23,140.09 153.60,117.64 143.71,96.00 C142.32,92.97 140.88,89.43 140.49,88.13 C139.29,84.09 142.20,86.14 145.56,91.71 C149.91,98.91 152.04,106.18 152.70,116.06 C154.28,139.66 138.80,159.83 114.77,165.49 ZM 109.42 148.78 C108.85,152.32 109.01,153.00 110.41,153.00 C115.30,153.00 126.54,144.57 129.75,138.50 C132.99,132.37 133.50,120.00 130.52,120.00 C129.84,120.00 126.38,122.67 122.82,125.93 C115.81,132.35 110.64,141.17 109.42,148.78 ZM 90.41 150.65 C96.05,153.90 97.58,153.41 97.19,148.46 C96.65,141.58 92.51,134.24 85.00,126.86 C81.16,123.09 77.34,120.00 76.51,120.00 C75.31,120.00 75.00,121.41 75.00,126.80 C75.00,138.04 78.86,144.00 90.41,150.65 Z"/>
+      </svg>
+    </div>
+
+    <div class="name rise" style="animation-delay:.08s">Espaço Elias Affonso</div>
+    <div class="sub rise" style="animation-delay:.14s">Clínica Odontológica</div>
+    <p class="intro rise" style="animation-delay:.2s">Cuidado, experiência e confiança para o seu sorriso.</p>
+
+    <nav class="links" aria-label="Links principais">
+      <a class="link rise" style="animation-delay:.28s" href="espaco-elias-affonso-prototipo.html">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H8l-4 4V4z"/></svg>
+        </span>
+        <span class="text">
+          <span class="label">Conheça nosso site oficial</span>
+          <span class="detail">Odontologia com cuidado por inteiro</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link rise" style="animation-delay:.34s" href="https://wa.me/553533324286?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação." target="_blank" rel="noreferrer">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>
+        </span>
+        <span class="text">
+          <span class="label">Agende uma consulta</span>
+          <span class="detail">Fale com nossa equipe pelo WhatsApp</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link google rise" style="animation-delay:.4s" href="https://share.google/2Ne2iRJHAC3Es1qor" target="_blank" rel="noreferrer">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.6L21 9l-5 4.3L17.4 20 12 16.4 6.6 20 8 13.3 3 9l6.4-.4L12 2z"/></svg>
+        </span>
+        <span class="text">
+          <span class="stars">★★★★★</span>
+          <span class="label">Somos 5 estrelas no Google</span>
+          <span class="detail">Veja o que nossos pacientes dizem</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </nav>
+
+    <p class="location rise" style="animation-delay:.46s">São Lourenço · Minas Gerais</p>
+    <a class="insta rise" style="animation-delay:.5s" href="https://www.instagram.com/espacoeliasaffonso/" target="_blank" rel="noreferrer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      @espacoeliasaffonso
+    </a>
+    <div class="foot rise" style="animation-delay:.56s">Desde 2009, cuidando de sorrisos</div>
+  </main>
+</body>
+</html>
